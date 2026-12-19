@@ -1,0 +1,11 @@
+{
+  "appId": "com.funneliq.app",
+  "appName": "FunnelIQ",
+  "webDir": "www",
+  "server": {
+    "url": "https://funnel-iq.xo.je",
+    "cleartext": false,
+    "allowNavigation": ["funnel-iq.xo.je"]
+  },
+  "android": { "allowMixedContent": false }
+}
